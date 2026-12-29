@@ -9,7 +9,7 @@ resource "aidial_model" "aws_nvidia_nemotron_nano_9b_v2" {
   deprecation_date = "2026-09-30"
   end_of_service   = "2027-03-30"
   icon_url         = "nvidia.svg"
-  description      = "NVIDIA-Nemotron-Nano-9B-v2 is a 9B-parameter open model tailored for efficient reasoning, coding, and general chat on a single modern GPU. It’s part of NVIDIA’s Nemotron Nano family, optimized for high throughput and low memory usage in real-world applications. This model is ideal for deevlopers who want a cost-effective open model for reasoning, coding, and chat. The primary use-cases include RAG-based assistants, analytics and business intelligence copilots, and cost effective customer support bots."
+  description      = "NVIDIA Nemotron Nano is a flagship 70B-parameter model that delivers unmatched enterprise-grade intelligence for every workload."
   description_keywords = [
     "Text Generation",
   ]
