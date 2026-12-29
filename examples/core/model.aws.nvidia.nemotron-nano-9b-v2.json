@@ -7,7 +7,7 @@
   "deprecationDate": "2026-09-30",
   "endOfService": "2027-03-30",
   "iconUrl": "nvidia.svg",
-  "description": "NVIDIA Nemotron Nano is a flagship 70B-parameter model that delivers unmatched enterprise-grade intelligence for every workload.",
+  "description": "Nemotron Nano 9B v2 is NVIDIA's 9-billion parameter model optimized for efficient text generation, reasoning, and coding on NVIDIA hardware.",
   "descriptionKeywords": [
     "Text Generation"
   ],

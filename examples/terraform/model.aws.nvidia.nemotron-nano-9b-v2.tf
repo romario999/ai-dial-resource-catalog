@@ -9,7 +9,7 @@ resource "aidial_model" "aws_nvidia_nemotron_nano_9b_v2" {
   deprecation_date = "2026-09-30"
   end_of_service   = "2027-03-30"
   icon_url         = "nvidia.svg"
-  description      = "NVIDIA Nemotron Nano is a flagship 70B-parameter model that delivers unmatched enterprise-grade intelligence for every workload."
+  description      = "Nemotron Nano 9B v2 is NVIDIA's 9-billion parameter model optimized for efficient text generation, reasoning, and coding on NVIDIA hardware."
   description_keywords = [
     "Text Generation",
   ]
