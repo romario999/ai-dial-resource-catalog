@@ -64,7 +64,13 @@ resource "aidial_model" "aws_anthropic_claude_opus_5_5" {
       mode = "passthrough"
     }
   }
-  upstreams       = []
+  upstreams = [
+    {
+      extra_data = {
+        compatible_model_id = "anthropic.claude-opus-4-6-v1"
+      }
+    },
+  ]
   default_headers = {}
   interceptors    = []
 }

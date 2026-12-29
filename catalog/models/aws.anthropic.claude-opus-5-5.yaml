@@ -7,6 +7,7 @@ labels:
   capability: coding
   modality: text-image
   status: ga
+  compatible_model_id: "anthropic.claude-opus-4-6-v1"  # tracked: https://github.com/epam/ai-dial-adapter-bedrock/issues/552
 metadata:
   path: aws.anthropic.claude-opus-5-5
 spec:
@@ -57,7 +58,9 @@ spec:
       mode: passthrough
     anthropicMessages:
       mode: passthrough
-  upstreams: []
+  upstreams:
+    - extraData:
+        compatible_model_id: anthropic.claude-opus-4-6-v1
   # userRoles: []
   defaultHeaders: {}
   interceptors: []
